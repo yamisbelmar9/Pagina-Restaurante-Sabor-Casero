@@ -28,41 +28,42 @@
         </ul>
       </nav>
     </div>
-    <h1>Contacto</h1>
   </header>
 
   <main>
+        <h1>Contacto</h1> <br> <br> 
+
     <section class="contacto">
       <div class="datos">
         <h2>Mapa de ubicación</h2>
         <iframe src="https://www.google.com/maps?q=Pueblo+Nuevo,+67490+N.L.&amp;output=embed" title="Mapa de ubicación de Restaurante Sabor Casero" loading="lazy"></iframe>
         <p class="como-llegar">
-          <img src="images/ubi.jpg" alt="Icono de ubicación">
+          <img src="images/ubi.png" alt="Icono de ubicación">
           <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Pueblo+Nuevo,+67490+N.L." target="_blank" rel="noopener">Cómo llegar</a>
         </p>
         <ul>
-          <li><img src="images/ubi.jpg" alt="Dirección"> Ejido Tepehuaje "Pueblo Nuevo", Cadereyta Jiménez, N.L.</li>
-          <li><img src="images/correo.jpg" alt="Correo"> lidiabelmares75@gmail.com</li>
-          <li><img src="images/telefono.jpg" alt="Teléfono"> 828 173 99 55</li>
+          <li><img src="images/ubi.png" alt="Dirección"> Ejido Tepehuaje "Pueblo Nuevo", Cadereyta Jiménez, N.L.</li>
+          <li><img src="images/mail.png" alt="Correo"> resaborcasero@gmail.com</li>
+          <li><img src="images/telefono.png" alt="Teléfono"> 828 173 99 55</li>
         </ul>
       </div>
 
       <form id="form-contacto" action="#" method="post">
         <h2>Reservaciones y pedidos</h2>
         <div class="campo">
-          <img src="images/nombre.jpg" alt="Nombre">
+          <img src="images/nombre.png" alt="Nombre">
           <input type="text" name="nombre" placeholder="Tu nombre" aria-label="Tu nombre" required>
         </div>
         <div class="campo">
-          <img src="images/correo.jpg" alt="Correo electrónico">
+          <img src="images/mail.png" alt="Correo electrónico">
           <input type="email" name="correo" placeholder="Tu correo" aria-label="Tu correo" required>
         </div>
         <div class="campo">
-          <img src="images/telefono.jpeg" alt="Teléfono">
+          <img src="images/telefono.png" alt="Teléfono">
           <input type="tel" name="telefono" placeholder="Tu teléfono" aria-label="Tu teléfono">
         </div>
         <div class="campo">
-          <img src="images/comentario.jpg" alt="Comentarios">
+          <img src="images/comentario.png" alt="Comentarios">
           <textarea name="comentarios" placeholder="Fecha, número de personas o tu pedido" aria-label="Comentarios" rows="5"></textarea>
         </div>
         <button type="submit" class="boton-primario" id="btn-enviar">Enviar</button>
@@ -73,11 +74,10 @@
 
   <footer>
     <div class="redes">
-      <a href="https://www.facebook.com/yamilethhhbelmares" target="_blank" rel="noopener"><img src="images/face.jpg" alt="Facebook de Sabor Casero"></a>
-      <a href="https://www.instagram.com/_yamilethhbm?xtok=YmN6cjA3MnYwYmh5&utm_-source=qr" target="_blank" rel="noopener"><img src="images/insta.jpg" alt="Instagram de Sabor Casero"></a>
+      <a href="https://www.instagram.com/_yamilethhbm?xtok=YmN6cjA3MnYwYmh5&utm_-source=qr" target="_blank" rel="noopener"><img src="images/insta.png" alt="Instagram de Sabor Casero"></a>
     </div>
     <p class="derechos">&copy; 2026 Restaurante Sabor Casero &middot; Ejido Tepehuaje, Cadereyta Jiménez, N.L.</p>
-    <a href="contacto.html"><img src="images/comentario.jpg" alt="Escríbenos un mensaje"></a>
+    <a href="contacto.html"><img src="images/comentario.png" alt="Escríbenos un mensaje"></a>
   </footer>
 
   <script>
@@ -88,14 +88,10 @@
       var abierto = menu.classList.toggle("abierto");
       boton.setAttribute("aria-expanded", abierto);
     });
-  </script>
 
-  <script>
     // ===== CONEXIÓN A LA BASE DE DATOS (Supabase) =====
-    // Pega aquí tus datos de Supabase (Project Settings > API)
-    var SUPABASE_URL = "https://zxavtolenqptyiijidfw.supabase.co";
-";
-    var SUPABASE_KEY = "sb_publishable_DUNinQ721DYfINAbLop55A_iR7f8gLz";
+    var SUPABASE_URL = "https://zureslvtzptwssbhelyr.supabase.co";
+    var SUPABASE_KEY = "sb_publishable_umN_Lbtp0WWRJea-LOfCzA_JNFv8u_L";
 
     var form = document.getElementById("form-contacto");
     var mensaje = document.getElementById("mensaje-form");
@@ -119,7 +115,6 @@
         headers: {
           "Content-Type": "application/json",
           "apikey": SUPABASE_KEY,
-          "Authorization": "Bearer " + SUPABASE_KEY,
           "Prefer": "return=minimal"
         },
         body: JSON.stringify(datos)
@@ -139,4 +134,3 @@
   </script>
 </body>
 </html>
-
